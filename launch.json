@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+    "name": "Debug STM32G051",
+    "type": "cortex-debug",
+    "request": "launch",
+    "cwd": "${workspaceFolder}",
+    "executable": "${workspaceFolder}/build/Debug/PROGRAM_STMG051.elf",
+
+    "servertype": "stlink",
+   "serverpath": "C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin/ST-LINK_gdbserver.exe",
+
+    "stm32cubeprogrammer": "C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin",
+
+    "gdbPath": "C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/arm-none-eabi-gdb.exe",
+
+    "objdumpPath": "C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/arm-none-eabi-objdump.exe",
+
+    "armToolchainPath": "C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin",
+
+    "device": "STM32G051C6T6",
+    "interface": "swd",
+    "runToEntryPoint": "main",
+    "showDevDebugOutput": "raw"
+}
+    ]
+}
