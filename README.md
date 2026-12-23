@@ -18,3 +18,5 @@ Long-term stability was evaluated through continuous operation tests lasting up 
 The system was also evaluated under GPS PPS signal loss. When the PPS signal is lost, the DAC retains its last set value and the VCXO continues generating an output signal. However, active frequency correction stops, meaning that the output frequency can gradually drift due to temperature changes and other environmental influences.
 
 GPSDO V3 is the final working prototype and the recommended version for use and further development.
+
+![GPSDO-FINAL](KONCNOVEZJE.png)
